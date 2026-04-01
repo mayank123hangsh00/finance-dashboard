@@ -1,0 +1,11 @@
+.insights-section__charts {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--space-5);
+}
+
+@media (max-width: 1024px) {
+  .insights-section__charts {
+    grid-template-columns: 1fr;
+  }
+}

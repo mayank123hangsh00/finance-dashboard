@@ -1,0 +1,40 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-weight: var(--weight-medium);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.badge--sm {
+  font-size: var(--font-xs);
+  padding: 4px 10px;
+}
+
+.badge--md {
+  font-size: var(--font-sm);
+  padding: 5px 12px;
+}
+
+.badge--filled {
+  background: var(--badge-bg, var(--accent-primary-light));
+  color: var(--badge-color, var(--accent-primary));
+}
+
+.badge--outline {
+  background: transparent;
+  border: 1px solid var(--badge-color, var(--accent-primary));
+  color: var(--badge-color, var(--accent-primary));
+}
+
+.badge--income {
+  background: var(--color-income-bg);
+  color: var(--color-income);
+}
+
+.badge--expense {
+  background: var(--color-expense-bg);
+  color: var(--color-expense);
+}

@@ -1,0 +1,48 @@
+.transactions-section__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.transactions-section__export-wrapper {
+  position: relative;
+  margin-left: auto;
+}
+
+.transactions-section__export-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  min-width: 180px;
+  z-index: var(--z-dropdown);
+  animation: fadeInScale 0.15s ease;
+  overflow: hidden;
+}
+
+.export-menu__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+.export-menu__item:hover {
+  background: var(--accent-primary-light);
+  color: var(--accent-primary);
+}
+
+.transactions-section__table-card {
+  padding: 0;
+  overflow: hidden;
+}
+.transactions-section__table-card .tx-table th {
+  background: var(--bg-card);
+}

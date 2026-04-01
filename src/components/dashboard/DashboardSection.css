@@ -1,0 +1,18 @@
+.dashboard-section__charts {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--space-5);
+  margin-bottom: var(--space-5);
+}
+
+.dashboard-section__bottom {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+@media (max-width: 1024px) {
+  .dashboard-section__charts {
+    grid-template-columns: 1fr;
+  }
+}

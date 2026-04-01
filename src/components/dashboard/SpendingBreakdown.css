@@ -1,0 +1,66 @@
+.spending-breakdown {
+  min-height: 360px;
+}
+
+.spending-breakdown__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.spending-breakdown__chart {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spending-breakdown__center-label {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.spending-breakdown__center-value {
+  font-size: var(--font-md);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.spending-breakdown__center-text {
+  font-size: var(--font-xs);
+  color: var(--text-tertiary);
+}
+
+.spending-breakdown__legend {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.spending-breakdown__legend-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--font-sm);
+  padding: var(--space-1) 0;
+}
+
+.spending-breakdown__legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.spending-breakdown__legend-label {
+  flex: 1;
+  color: var(--text-secondary);
+}
+
+.spending-breakdown__legend-value {
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+}
